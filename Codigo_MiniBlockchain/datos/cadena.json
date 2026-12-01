@@ -1,0 +1,40 @@
+{
+  "algoritmo": "SHA-256",
+  "bloques": [
+    {
+      "id": 0,
+      "timestamp": "2026-11-30 21:18:55",
+      "datos": "Bloque génesis",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash_actual": "47c14b662b28c08b3b1bf713eff5540037cfc5a214a503c3a2190010757f4e1b"
+    },
+    {
+      "id": 1,
+      "timestamp": "2026-11-30 21:18:55",
+      "datos": "Ana transfiere $500 a Luis",
+      "prev_hash": "47c14b662b28c08b3b1bf713eff5540037cfc5a214a503c3a2190010757f4e1b",
+      "hash_actual": "3d36296dd0c4b4c9195b0c8379e7628b1c40a90da0ec8a954ea271f13c7ae394"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-11-30 21:18:55",
+      "datos": "Luis transfiere $120 a Eva",
+      "prev_hash": "3d36296dd0c4b4c9195b0c8379e7628b1c40a90da0ec8a954ea271f13c7ae394",
+      "hash_actual": "9334ec0e3d8fece773819e0344769948246e830a2519f2c538ca17ce38376536"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-11-30 21:18:55",
+      "datos": "Eva transfiere $75 a Carlos",
+      "prev_hash": "9334ec0e3d8fece773819e0344769948246e830a2519f2c538ca17ce38376536",
+      "hash_actual": "0188d35f810525bc430c59f25309447558ce41e466e10b0848e8f4baddf27155"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-11-30 21:18:55",
+      "datos": "Carlos transfiere $30 a Ana",
+      "prev_hash": "0188d35f810525bc430c59f25309447558ce41e466e10b0848e8f4baddf27155",
+      "hash_actual": "0914dcfa6a44f397a5028b4ca4b965e092ad230e5a0948d537a15c5891f7d646"
+    }
+  ]
+}
